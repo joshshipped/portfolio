@@ -1,0 +1,44 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/dm-sans';
+@import '@fontsource-variable/playfair-display';
+
+@theme {
+  --color-bg: #0f0f0f;
+  --color-surface: rgba(255, 255, 255, 0.03);
+  --color-line: rgba(255, 255, 255, 0.08);
+  --color-ink: #f5f0e8;
+  --color-ink-muted: rgba(245, 240, 232, 0.62);
+  --color-ink-faint: rgba(245, 240, 232, 0.38);
+  --color-accent: #fb923c;
+
+  --font-display: 'Playfair Display Variable', 'Playfair Display', Georgia, serif;
+  --font-body: 'DM Sans Variable', 'DM Sans', system-ui, sans-serif;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+section {
+  scroll-margin-top: 4.5rem;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+::selection {
+  background-color: rgba(251, 146, 60, 0.35);
+}

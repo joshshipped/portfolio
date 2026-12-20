@@ -29,7 +29,7 @@ export const About = () => (
       </div>
       <div
         aria-hidden="true"
-        className="rounded-2xl border border-line bg-surface p-6 font-mono text-[0.8rem] leading-7 text-ink-muted"
+        className="min-w-0 rounded-2xl border border-line bg-surface p-6 font-mono text-[0.8rem] leading-7 text-ink-muted"
       >
         <p className="mb-2 text-ink-faint">$ git log --oneline</p>
         {shippedLog.map((entry) => (

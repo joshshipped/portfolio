@@ -36,7 +36,7 @@ export const socials: Social[] = [
   {
     name: 'Email',
     handle: 'hello@…',
-    href: 'hello.joshshipped@gmail.com',
+    href: 'mailto:hello.joshshipped@gmail.com',
     icon: 'email',
   },
 ]

@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Channel material and working notes: local only, not part of the public code
+/content/

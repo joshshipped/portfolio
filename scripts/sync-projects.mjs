@@ -5,6 +5,9 @@ import { readdirSync, readFileSync, writeFileSync, existsSync, statSync } from '
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
+// On Vercel there are no sibling folders to sync, and the card list is curated in git.
+if (process.env.VERCEL) process.exit(0)
+
 const PORTFOLIO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const ROOT = path.resolve(PORTFOLIO, '..')
 const PROJECTS_TS = path.join(PORTFOLIO, 'src', 'data', 'projects.ts')

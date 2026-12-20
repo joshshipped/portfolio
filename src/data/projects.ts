@@ -23,6 +23,38 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    slug: 'advent-of-tiny-details',
+    name: 'Advent of Tiny Details',
+    description:
+      'An advent calendar with 24 doors. Behind each one, a switch shows the same UI element without and with one tiny detail.',
+    tags: ['React', 'TypeScript', 'Framer Motion', 'Tailwind CSS'],
+    screenshot: '/screenshots/advent-of-tiny-details.png',
+  },
+  {
+    slug: 'habit-tracker',
+    name: 'Training Arc',
+    description:
+      'A habit tracker without streaks: planned days off, a month comparison against your own last month and a year view. Works offline.',
+    tags: ['React', 'TypeScript', 'Framer Motion', 'Tailwind CSS', 'PWA'],
+    screenshot: '/screenshots/habit-tracker.png',
+  },
+  {
+    slug: 'worst-signup-form',
+    name: 'The Worst Signup Form',
+    description:
+      'Four terrible form fields, from a cookie banner that counts up to a password with gravity. Each one comes with the version that should have been there.',
+    tags: ['React', 'TypeScript', 'Tailwind CSS'],
+    screenshot: '/screenshots/worst-signup-form.png',
+  },
+  {
+    slug: 'portfolio-game',
+    name: 'The Playable Portfolio',
+    description:
+      'This portfolio as a small platformer. Run, jump and fall through its sections, with headings, cards and buttons as platforms.',
+    tags: ['React', 'TypeScript', 'Canvas'],
+    screenshot: '/screenshots/portfolio-game.png',
+  },
+  {
     slug: 'expense-dashboard',
     name: 'Expense Dashboard',
     description:
